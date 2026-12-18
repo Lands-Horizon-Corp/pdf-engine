@@ -10,6 +10,12 @@ image `zalven88/pdf-engine:X.Y.Z` (also `X.Y`, `X` and `latest`).
 
 ## [Unreleased]
 
+## [1.5.2] - 2026-12-18
+
+- fix: CI was failing because `.node/desktop/package.json` was left on 1.5.0 when the release moved to 1.5.1 (`node_contract` version check); every manifest now follows the release
+- chore: dependencies updated (`Cargo.lock`, and the e2e and benchmark npm lockfiles); the wasm build stays on wasm-bindgen 0.2.129 until `scripts/build.js` supports 0.2.130
+- chore: authors added to the native and wasm crates
+
 ## [1.5.0] - 2026-10-28
 
 Pagination, right-to-left text and a Chrome parity score. Every page of a growing corpus (now 212 pages: whole documents,

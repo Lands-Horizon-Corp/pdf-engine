@@ -2,6 +2,9 @@
 name = "pdf-engine"
 version = "1.5.1"
 edition = "2024"
+authors = [
+    "Zalven Dayao<zalvendayao888@gmail.com>",
+]
 
 [dependencies]
 chrono = "0.4.45"

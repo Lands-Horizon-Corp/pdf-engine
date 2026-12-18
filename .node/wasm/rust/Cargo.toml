@@ -2,6 +2,9 @@
 name = "pdf-engine-wasm"
 version = "1.5.1"
 edition = "2024"
+authors = [
+    "Zalven Dayao<zalvendayao888@gmail.com>",
+]
 description = "pdf-engine for the browser: the same renderer, compiled to WebAssembly"
 license = "MIT"
 publish = false
